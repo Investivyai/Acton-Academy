@@ -64,7 +64,7 @@ const blueprintData = [
   {
     id: "school-brain",
     title: "School Brain",
-    description: "Wellington-specific knowledge",
+    description: "Columbus Academy-specific knowledge",
     details: [
       "Curriculum and syllabi alignment",
       "Grading rubrics and policies",
@@ -260,7 +260,7 @@ export default function BlueprintPage() {
         <div className="rounded-lg border border-primary/30 bg-card/50 p-4 backdrop-blur-sm">
           <h3 className="mb-2 text-sm font-semibold text-primary">Tier 1: School Brain</h3>
           <p className="text-xs text-muted-foreground">
-            Wellington-specific knowledge: curricula, rubrics, policies, and institutional tone
+            Columbus Academy-specific knowledge: curricula, rubrics, policies, and institutional tone
           </p>
         </div>
         <div className="rounded-lg border border-primary/30 bg-card/50 p-4 backdrop-blur-sm">
