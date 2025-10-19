@@ -227,7 +227,7 @@ export default function BlueprintPage() {
 
       {/* Header */}
       <div className="relative z-10 mb-12 text-center">
-        <h1 className="mb-2 text-4xl font-bold tracking-tight text-foreground">Wellington School AI Platform</h1>
+        <h1 className="mb-2 text-4xl font-bold tracking-tight text-foreground">Columbus Academy AI Platform</h1>
         <p className="text-lg text-muted-foreground">Two-tier personalization system: The School Brain &amp; The Student Twin.</p>
         <p className="mt-4 text-sm text-primary drop-shadow-[0_0_8px_rgba(0,102,109,0.5)]">
           Hover over components to explore the system

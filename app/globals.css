@@ -4,14 +4,14 @@
 @custom-variant dark (&:is(.dark *));
 
 :root {
-  /* Wellington School brand colors - dark charcoal, teal, white */
+  /* Columbus Academy brand colors - dark charcoal, teal, white */
   --background: oklch(0.02 0 0); /* #000406 - dark charcoal */
   --foreground: oklch(1 0 0); /* white */
   --card: oklch(0.08 0 0); /* slightly lighter charcoal for cards */
   --card-foreground: oklch(1 0 0);
   --popover: oklch(0.08 0 0);
   --popover-foreground: oklch(1 0 0);
-  --primary: oklch(0.45 0.08 200); /* #00666d - Wellington teal */
+  --primary: oklch(0.45 0.08 200); /* #00666d - Columbus Academy teal */
   --primary-foreground: oklch(1 0 0);
   --secondary: oklch(0.15 0 0);
   --secondary-foreground: oklch(1 0 0);
