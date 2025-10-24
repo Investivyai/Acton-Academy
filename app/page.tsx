@@ -64,7 +64,7 @@ const blueprintData = [
   {
     id: "school-brain",
     title: "School Brain",
-    description: "Columbus School for Girls-specific knowledge",
+    description: "Marburn Academy-specific knowledge",
     details: [
       "Curriculum and syllabi alignment",
       "Grading rubrics and policies",
@@ -227,7 +227,7 @@ export default function BlueprintPage() {
 
       {/* Header */}
       <div className="relative z-10 mb-12 text-center">
-        <h1 className="mb-2 text-4xl font-bold tracking-tight text-foreground">Columbus School for Girls AI Platform</h1>
+        <h1 className="mb-2 text-4xl font-bold tracking-tight text-foreground">Marburn Academy AI Platform</h1>
         <p className="text-lg text-muted-foreground">Two-tier personalization system: The School Brain &amp; The Student Twin.</p>
         <p className="mt-4 text-sm text-primary drop-shadow-[0_0_8px_rgba(0,102,109,0.5)]">
           Hover over components to explore the system
@@ -260,7 +260,7 @@ export default function BlueprintPage() {
         <div className="rounded-lg border border-primary/30 bg-card/50 p-4 backdrop-blur-sm">
           <h3 className="mb-2 text-sm font-semibold text-primary">Tier 1: School Brain</h3>
           <p className="text-xs text-muted-foreground">
-            Columbus School for Girls-specific knowledge: curricula, rubrics, policies, and institutional tone
+            Marburn Academy-specific knowledge: curricula, rubrics, policies, and institutional tone
           </p>
         </div>
         <div className="rounded-lg border border-primary/30 bg-card/50 p-4 backdrop-blur-sm">
